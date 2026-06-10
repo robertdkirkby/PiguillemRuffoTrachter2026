@@ -31,6 +31,7 @@ N_retired_post  = 80;        % post-retirement periods carried (~20 years; death
 N_j             = Params.T_retire + N_retired_post; % total ages in the finite-horizon problem
 % N_j=252, paper only uses 389, but probability of surviving as far as age 120 is borderline 0, so I just trim it to age 85 as the max.
 % [This is a paper about unemployment, what happens 20+ years after retirement is not something that needs modelling in detail.]
+% [Also, toolkit does not yet have a way to kill off n_semiz in retirement, so involves a lot of unnecessary compute]
 
 %% Parameters (Table 1)
 Params.alpha   = 0.3;
